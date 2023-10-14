@@ -1,1 +1,2 @@
-Welcome to the InfiniteBeatSaber wiki!
+## Wiki Pages
+- [[Idea pool]]
