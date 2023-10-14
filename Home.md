@@ -1,2 +1,2 @@
 ## Wiki Pages
-- [[Idea pool]]
+- [[Idea Pool]]
